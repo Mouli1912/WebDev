@@ -1,4 +1,4 @@
-const studentDatabase = ['john', 'Arick' , 'eleven', 'jordan'];
+const studentDatabase = ["john", "Arick", "eleven", "jordan"];
 
 
 const findStudent =(allStudents, studentName)=>{
@@ -8,5 +8,4 @@ const findStudent =(allStudents, studentName)=>{
         }
     }
 };
-
-findStudent(studentDatabase, "Arick");
+findStudent(studentDatabase, "jordan");
