@@ -21,6 +21,7 @@ const searchForItem =(item)=>{
             console.log(`found:${item}`);
         }
     }
+<<<<<<< HEAD
   for (let j= 0; j<groceries.length; j++){
     if (groceries[j] === item){
         console.log(`Found:${item}2`);
@@ -79,3 +80,7 @@ mynewArray.push("watermelon");
 console.log(mynewArray);
 
 
+=======
+};
+findStudent(studentDatabase, "jordan");
+>>>>>>> 7225514b9aadccd0cf5fffd97d06e0864734ba10
