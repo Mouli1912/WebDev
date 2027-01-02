@@ -47,4 +47,35 @@ console.log(`pair:${arr[i]}, ${arr[j]}`);
 const numbers =[1, 2, 3, 4, 5];
 findPairs(numbers);
 
-//O(logn)
+//Array 
+
+const stringArr= ['q', 'w', 'e', ];
+const number = [1,2,3,4,5,];
+const boolArr = [true  ,false];
+const mixed = ["a", 2 , true, undefine , null,{a:'A'}, ["b"]];
+console.log(mixed);
+
+
+class  AMyArry{
+    constructor (){
+        this.length = 0;
+this.data = {} ;
+   }
+} 
+push(item){
+this.data[this.length ]= item;
+this.length++;
+return this.length;
+
+//console.log("-------", this .data[this.length]);
+}
+const mynewArray = new Array ();
+mynewArray.push("Apple");
+mynewArray.push("banana");
+mynewArray.push("lichi");
+mynewArray.push("pineapple");
+mynewArray.push("watermelon");
+
+console.log(mynewArray);
+
+
